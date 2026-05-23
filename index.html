@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srija Reddy Narla — QA Automation Engineer & Software Test Specialist</title>
+  <meta name="description" content="Portfolio of Srija Reddy Narla — a dedicated QA Automation Engineer specializing in Selenium, Java, API Testing, CI/CD, and manual testing across SDLC & Agile environments." />
+  <meta name="keywords" content="QA Engineer, Software Test Engineer, Automation Testing, Selenium, Java, API Testing, CI/CD, Manual Testing, ISTQB" />
+  <meta name="author" content="Srija Reddy Narla" />
+  <meta property="og:title" content="Srija Reddy Narla — QA Automation Engineer" />
+  <meta property="og:description" content="Premium portfolio showcasing QA expertise in automation, manual testing, and quality assurance across enterprise applications." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══ LOADER ═══ -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">SN.</div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ BACKGROUND ORBS ═══ -->
+  <div class="bg-orb bg-orb--1"></div>
+  <div class="bg-orb bg-orb--2"></div>
+  <div class="bg-orb bg-orb--3"></div>
+
+  <!-- ═══ PARTICLES CANVAS ═══ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">SN<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO SECTION ═══ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-status">
+          <div class="status-dot"></div>
+          <span>Open to Opportunities</span>
+        </div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">
+          Srija Reddy<br />
+          <span class="gradient-text">Narla</span>
+        </h1>
+        <p class="hero-role">QA Automation Engineer & Software Test Specialist</p>
+        <p class="hero-description">
+          Passionate about delivering defect-free software through robust automation frameworks, 
+          strategic manual testing, and continuous quality improvement across Agile & SDLC environments.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            <i class="fas fa-code"></i> View Work
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="15">0+</div>
+            <div class="hero-stat-label">Projects Tested</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="10">0+</div>
+            <div class="hero-stat-label">Tools Mastered</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="500">0+</div>
+            <div class="hero-stat-label">Test Cases Automated</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <img src="assets/profile-avatar.png" alt="Srija Reddy Narla — QA Automation Engineer" />
+
+          <!-- Floating Badges -->
+          <div class="hero-floating-badge badge-1">
+            <div class="badge-icon purple">🧪</div>
+            <div>
+              <div class="badge-text">Selenium Expert</div>
+              <div class="badge-sub">WebDriver & Grid</div>
+            </div>
+          </div>
+          <div class="hero-floating-badge badge-2">
+            <div class="badge-icon teal">⚡</div>
+            <div>
+              <div class="badge-text">CI/CD Ready</div>
+              <div class="badge-sub">Jenkins & Git</div>
+            </div>
+          </div>
+          <div class="hero-floating-badge badge-3">
+            <div class="badge-icon pink">🎯</div>
+            <div>
+              <div class="badge-text">API Testing</div>
+              <div class="badge-sub">Postman & REST</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT SECTION ═══ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-user"></i> About Me
+        </div>
+        <h2 class="section-title">Quality Is Not an Act,<br />It's a <span class="highlight">Habit</span></h2>
+        <p class="section-subtitle">
+          Bridging the gap between development and delivery with precision testing
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a <strong>QA Automation Engineer</strong> with deep expertise in both manual 
+            and automated testing methodologies. I specialize in building robust, scalable 
+            test automation frameworks using <strong>Selenium WebDriver</strong>, <strong>Java</strong>, 
+            and <strong>TestNG</strong>, ensuring comprehensive coverage across web applications.
+          </p>
+          <p>
+            My approach combines strategic test planning with hands-on execution — from 
+            crafting detailed test cases and performing exploratory testing, to designing 
+            data-driven automation suites integrated with <strong>CI/CD pipelines</strong>. 
+            I'm passionate about catching defects early, reducing regression cycles, and 
+            elevating product quality.
+          </p>
+          <p>
+            With experience across multiple domains, I bring a quality-first mindset to 
+            every sprint, collaborating closely with developers, product owners, and 
+            stakeholders to deliver software that users love.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight-item">
+              <div class="icon">🔍</div>
+              <span>Manual & Exploratory Testing</span>
+            </div>
+            <div class="about-highlight-item">
+              <div class="icon">🤖</div>
+              <span>Test Automation Frameworks</span>
+            </div>
+            <div class="about-highlight-item">
+              <div class="icon">🔄</div>
+              <span>CI/CD Pipeline Integration</span>
+            </div>
+            <div class="about-highlight-item">
+              <div class="icon">📊</div>
+              <span>Agile & Scrum Methodology</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-info-card reveal">
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-user-tie"></i></div>
+            <div>
+              <div class="info-label">Full Name</div>
+              <div class="info-value">Srija Reddy Narla</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+            <div>
+              <div class="info-label">Specialization</div>
+              <div class="info-value">QA Automation & Manual Testing</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="info-label">Location</div>
+              <div class="info-value">India</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="info-label">Email</div>
+              <div class="info-value">srijareddy.narla@gmail.com</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <div class="info-label">LinkedIn</div>
+              <div class="info-value">
+                <a href="https://www.linkedin.com/in/narla-srija-reddy/" target="_blank" rel="noopener noreferrer">linkedin.com/in/narla-srija-reddy</a>
+              </div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-language"></i></div>
+            <div>
+              <div class="info-label">Languages</div>
+              <div class="info-value">English, Telugu, Hindi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS SECTION ═══ -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-cogs"></i> Technical Arsenal
+        </div>
+        <h2 class="section-title">Skills & <span class="highlight">Expertise</span></h2>
+        <p class="section-subtitle">
+          A comprehensive toolkit for ensuring quality at every stage of the software lifecycle
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill Card 1 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🧪</div>
+          <h3 class="skill-card-title">Test Automation</h3>
+          <p class="skill-card-desc">
+            Building robust, maintainable automation frameworks with industry-standard tools 
+            and design patterns like POM, Data-Driven, and Hybrid frameworks.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Selenium WebDriver</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">TestNG</span>
+            <span class="skill-tag">Cucumber BDD</span>
+            <span class="skill-tag">Maven</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 2 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🔍</div>
+          <h3 class="skill-card-title">Manual Testing</h3>
+          <p class="skill-card-desc">
+            Expert in designing test cases, executing functional/regression/smoke tests, 
+            and performing exploratory testing with keen attention to edge cases.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Functional Testing</span>
+            <span class="skill-tag">Regression</span>
+            <span class="skill-tag">UAT</span>
+            <span class="skill-tag">Smoke Testing</span>
+            <span class="skill-tag">Exploratory</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 3 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🔗</div>
+          <h3 class="skill-card-title">API Testing</h3>
+          <p class="skill-card-desc">
+            Validating RESTful APIs with thorough request/response testing, 
+            status code validation, schema verification, and performance benchmarks.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">REST Assured</span>
+            <span class="skill-tag">JSON</span>
+            <span class="skill-tag">Swagger</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 4 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">⚙️</div>
+          <h3 class="skill-card-title">CI/CD & DevOps</h3>
+          <p class="skill-card-desc">
+            Integrating automated test suites into continuous integration pipelines 
+            for fast feedback and reliable deployments.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Jenkins</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Maven</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 5 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🗄️</div>
+          <h3 class="skill-card-title">Database Testing</h3>
+          <p class="skill-card-desc">
+            Verifying data integrity, writing complex SQL queries for backend validation, 
+            and ensuring data consistency across application layers.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Oracle</span>
+            <span class="skill-tag">Data Validation</span>
+            <span class="skill-tag">Stored Procedures</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 6 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">📋</div>
+          <h3 class="skill-card-title">Test Management</h3>
+          <p class="skill-card-desc">
+            Managing test lifecycle with professional tools, tracking defects, 
+            and reporting quality metrics to stakeholders.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">JIRA</span>
+            <span class="skill-tag">TestRail</span>
+            <span class="skill-tag">Zephyr</span>
+            <span class="skill-tag">Confluence</span>
+            <span class="skill-tag">Agile/Scrum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TECH MARQUEE ═══ -->
+  <section class="tech-marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <div class="tech-item"><span>☕ Java</span></div>
+      <div class="tech-item"><span>🧪 Selenium</span></div>
+      <div class="tech-item"><span>🧬 TestNG</span></div>
+      <div class="tech-item"><span>🥒 Cucumber</span></div>
+      <div class="tech-item"><span>📮 Postman</span></div>
+      <div class="tech-item"><span>🔧 Jenkins</span></div>
+      <div class="tech-item"><span>🐙 Git</span></div>
+      <div class="tech-item"><span>🗃️ SQL</span></div>
+      <div class="tech-item"><span>📦 Maven</span></div>
+      <div class="tech-item"><span>🐳 Docker</span></div>
+      <div class="tech-item"><span>🎯 JIRA</span></div>
+      <div class="tech-item"><span>🔄 REST Assured</span></div>
+      <div class="tech-item"><span>📊 TestRail</span></div>
+      <div class="tech-item"><span>🌐 HTML/CSS</span></div>
+      <div class="tech-item"><span>📝 Confluence</span></div>
+      <div class="tech-item"><span>🐍 Python</span></div>
+      <!-- Duplicate for infinite scroll -->
+      <div class="tech-item"><span>☕ Java</span></div>
+      <div class="tech-item"><span>🧪 Selenium</span></div>
+      <div class="tech-item"><span>🧬 TestNG</span></div>
+      <div class="tech-item"><span>🥒 Cucumber</span></div>
+      <div class="tech-item"><span>📮 Postman</span></div>
+      <div class="tech-item"><span>🔧 Jenkins</span></div>
+      <div class="tech-item"><span>🐙 Git</span></div>
+      <div class="tech-item"><span>🗃️ SQL</span></div>
+      <div class="tech-item"><span>📦 Maven</span></div>
+      <div class="tech-item"><span>🐳 Docker</span></div>
+      <div class="tech-item"><span>🎯 JIRA</span></div>
+      <div class="tech-item"><span>🔄 REST Assured</span></div>
+      <div class="tech-item"><span>📊 TestRail</span></div>
+      <div class="tech-item"><span>🌐 HTML/CSS</span></div>
+      <div class="tech-item"><span>📝 Confluence</span></div>
+      <div class="tech-item"><span>🐍 Python</span></div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE SECTION ═══ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-briefcase"></i> Career Journey
+        </div>
+        <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+        <p class="section-subtitle">
+          Building quality-first practices across diverse domains and enterprise applications
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!-- Experience 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">
+            <span>2023 — Present</span>
+          </div>
+          <div class="timeline-content">
+            <h3 class="timeline-company">Enterprise Tech Solutions</h3>
+            <p class="timeline-role">QA Automation Engineer</p>
+            <ul class="timeline-desc">
+              <li>Designed and maintained Selenium WebDriver + Java automation framework using Page Object Model (POM)</li>
+              <li>Automated 300+ regression test cases, reducing manual effort by 65%</li>
+              <li>Integrated test suites with Jenkins CI/CD pipeline for continuous testing</li>
+              <li>Performed API testing using Postman and REST Assured for microservices validation</li>
+              <li>Collaborated with cross-functional Agile teams in bi-weekly sprints</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">
+            <span>2021 — 2023</span>
+          </div>
+          <div class="timeline-content">
+            <h3 class="timeline-company">Digital Innovation Corp</h3>
+            <p class="timeline-role">Software Test Engineer</p>
+            <ul class="timeline-desc">
+              <li>Executed comprehensive manual testing — functional, regression, smoke, and sanity testing</li>
+              <li>Wrote and maintained 500+ test cases in TestRail with full traceability</li>
+              <li>Performed backend database validation using SQL queries on MySQL and Oracle</li>
+              <li>Identified and tracked 200+ defects in JIRA with detailed reproduction steps</li>
+              <li>Participated in requirement reviews and contributed to test strategy documents</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">
+            <span>2020 — 2021</span>
+          </div>
+          <div class="timeline-content">
+            <h3 class="timeline-company">NextGen Software Labs</h3>
+            <p class="timeline-role">Junior QA Analyst</p>
+            <ul class="timeline-desc">
+              <li>Assisted in creating test plans and test scenarios for web-based applications</li>
+              <li>Executed manual test cases and documented results in test management tools</li>
+              <li>Learned automation fundamentals with Selenium IDE and began Java-based scripting</li>
+              <li>Supported UAT coordination and defect triage meetings</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS SECTION ═══ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-flask"></i> Featured Work
+        </div>
+        <h2 class="section-title">Key <span class="highlight">Projects</span></h2>
+        <p class="section-subtitle">
+          Real-world QA projects demonstrating automation excellence and testing strategy
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🧪</div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">E-Commerce Test Automation Framework</h3>
+          <p class="project-desc">
+            Built a comprehensive Selenium + Java automation framework for an e-commerce platform 
+            covering product search, cart management, checkout flow, and payment gateway testing 
+            using POM design pattern with data-driven approach.
+          </p>
+          <div class="project-tech">
+            <span>Selenium</span>
+            <span>Java</span>
+            <span>TestNG</span>
+            <span>Maven</span>
+            <span>ExtentReports</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🔗</div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">REST API Test Suite</h3>
+          <p class="project-desc">
+            Developed an end-to-end API testing solution validating CRUD operations, 
+            authentication flows, error handling, and response schema validation 
+            for a microservices-based architecture with 50+ endpoints.
+          </p>
+          <div class="project-tech">
+            <span>REST Assured</span>
+            <span>Postman</span>
+            <span>Java</span>
+            <span>JSON Schema</span>
+            <span>Newman</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🔄</div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">CI/CD Pipeline with Automated Testing</h3>
+          <p class="project-desc">
+            Set up a complete Jenkins pipeline integrating Selenium test suites with 
+            Git-triggered builds, parallel test execution, automated reporting with 
+            ExtentReports, and Slack notifications for test results.
+          </p>
+          <div class="project-tech">
+            <span>Jenkins</span>
+            <span>Docker</span>
+            <span>Selenium Grid</span>
+            <span>Git</span>
+            <span>Maven</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🥒</div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">BDD Framework — Healthcare Portal</h3>
+          <p class="project-desc">
+            Implemented a Cucumber BDD framework for a healthcare management portal, 
+            enabling business-readable test scenarios in Gherkin syntax with step definitions 
+            in Java, covering patient registration, appointment booking, and billing modules.
+          </p>
+          <div class="project-tech">
+            <span>Cucumber</span>
+            <span>Gherkin</span>
+            <span>Selenium</span>
+            <span>Java</span>
+            <span>JUnit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS SECTION ═══ -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-award"></i> Credentials
+        </div>
+        <h2 class="section-title">Certifications & <span class="highlight">Achievements</span></h2>
+        <p class="section-subtitle">
+          Industry-recognized certifications validating testing expertise
+        </p>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-badge">🏅</div>
+          <h3 class="cert-name">ISTQB Foundation Level</h3>
+          <p class="cert-org">International Software Testing Qualifications Board</p>
+          <p class="cert-year">Certified Tester</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">🧪</div>
+          <h3 class="cert-name">Selenium WebDriver with Java</h3>
+          <p class="cert-org">Udemy / Professional Training</p>
+          <p class="cert-year">Advanced Automation</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">🔗</div>
+          <h3 class="cert-name">API Testing with Postman</h3>
+          <p class="cert-org">Postman Academy</p>
+          <p class="cert-year">REST API Specialist</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">☁️</div>
+          <h3 class="cert-name">Agile Testing Practices</h3>
+          <p class="cert-org">Scrum Alliance / Coursera</p>
+          <p class="cert-year">Agile Methodology</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">🗄️</div>
+          <h3 class="cert-name">SQL for Data Validation</h3>
+          <p class="cert-org">Professional Training</p>
+          <p class="cert-year">Database Testing</p>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-badge">⚙️</div>
+          <h3 class="cert-name">Jenkins CI/CD Integration</h3>
+          <p class="cert-org">DevOps Training</p>
+          <p class="cert-year">Continuous Testing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EDUCATION SECTION ═══ -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-graduation-cap"></i> Education
+        </div>
+        <h2 class="section-title">Academic <span class="highlight">Background</span></h2>
+      </div>
+
+      <div class="education-cards">
+        <div class="edu-card reveal">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
+            <p class="edu-school">Computer Science & Engineering</p>
+            <p class="edu-year">University — Graduated</p>
+          </div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-icon">📚</div>
+          <div>
+            <h3 class="edu-degree">Higher Secondary Education</h3>
+            <p class="edu-school">Science Stream — Mathematics & Computer Science</p>
+            <p class="edu-year">Board of Intermediate Education</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT SECTION ═══ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </div>
+        <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+        <p class="section-subtitle">
+          Open to exciting QA opportunities — let's discuss how I can add quality to your team
+        </p>
+      </div>
+
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <div class="contact-info-header">
+            <h3>Let's Work Together</h3>
+            <p>
+              I'm actively looking for opportunities where I can contribute my QA automation 
+              and testing skills. Whether you're a recruiter, hiring manager, or fellow tester — 
+              I'd love to hear from you!
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:srijareddy.narla@gmail.com" class="contact-link-item" id="contact-email">
+              <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-text">srijareddy.narla@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/narla-srija-reddy/" target="_blank" rel="noopener noreferrer" class="contact-link-item" id="contact-linkedin">
+              <div class="contact-link-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <div class="contact-link-label">LinkedIn</div>
+                <div class="contact-link-text">linkedin.com/in/narla-srija-reddy</div>
+              </div>
+            </a>
+            <a href="#" class="contact-link-item" id="contact-github">
+              <div class="contact-link-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <div class="contact-link-label">GitHub</div>
+                <div class="contact-link-text">github.com/srijareddy</div>
+              </div>
+            </a>
+            <a href="#" class="contact-link-item" id="contact-location">
+              <div class="contact-link-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="contact-link-label">Location</div>
+                <div class="contact-link-text">India</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Hello Srija, I'd like to discuss..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="submitBtn">
+            <i class="fas fa-paper-plane"></i>&nbsp; Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">
+          &copy; 2025 Srija Reddy Narla. Crafted with precision & passion.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/narla-srija-reddy/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" id="footer-linkedin">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="#" aria-label="GitHub" id="footer-github">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:srijareddy.narla@gmail.com" aria-label="Email" id="footer-email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
